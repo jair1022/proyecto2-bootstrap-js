@@ -1,0 +1,11 @@
+.git
+.gitignore
+Dockerfile
+docker-compose.yml
+docker-compose.run.yml
+README.md
+*.md
+node_modules
+*.log
+.vscode/
+__pycache__/

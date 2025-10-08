@@ -1,0 +1,11 @@
+# Archivos a ignorar
+node_modules/
+.env
+*.log
+__pycache__/
+.vscode/
+*.zip
+*.tar
+*.rar
+*.7z
+.DS_Store
